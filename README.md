@@ -2,8 +2,8 @@ Hey 👋 I'm Justin. I lead engineering at [runkora](https://runkora.io), where 
 
 #### What I'm working on
 
-- [runkora/kora](https://github.com/runkora/kora) - Run a software factory on your own Kubernetes cluster. The open source control plane for agent factories. (1 day ago)
-- [runkora/examples](https://github.com/runkora/examples) - Examples and agent factories to run on kora (4 weeks ago)
+- [runkora/kora](https://github.com/runkora/kora) - Run a software factory on your own Kubernetes cluster. The open source control plane for agent factories. (2 days ago)
+- [runkora/examples](https://github.com/runkora/examples) - Examples and agent factories to run on kora (1 month ago)
 
 #### Latest releases I've contributed to
 
@@ -11,9 +11,9 @@ Hey 👋 I'm Justin. I lead engineering at [runkora](https://runkora.io), where 
 
 #### Recent pull requests
 
-- [fix(inferencegw): refresh catalog before registering model scopes](https://github.com/runkora/kora/pull/1134) on [runkora/kora](https://github.com/runkora/kora) (today)
-- [fix(build): declare GH_STACK_VERSION in docker-bake.hcl](https://github.com/runkora/kora/pull/1131) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
-- [feat(sandbox): add the gh stack extension to kora-sandbox-dev](https://github.com/runkora/kora/pull/1128) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
-- [docs(quickstart): fix stale steps in the skill and note the kubectl context](https://github.com/runkora/examples/pull/8) on [runkora/examples](https://github.com/runkora/examples) (1 day ago)
+- [fix(inferencegw): refresh catalog before registering model scopes](https://github.com/runkora/kora/pull/1134) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
+- [fix(build): declare GH_STACK_VERSION in docker-bake.hcl](https://github.com/runkora/kora/pull/1131) on [runkora/kora](https://github.com/runkora/kora) (2 days ago)
+- [feat(sandbox): add the gh stack extension to kora-sandbox-dev](https://github.com/runkora/kora/pull/1128) on [runkora/kora](https://github.com/runkora/kora) (2 days ago)
+- [docs(quickstart): fix stale steps in the skill and note the kubectl context](https://github.com/runkora/examples/pull/8) on [runkora/examples](https://github.com/runkora/examples) (2 days ago)
 
 Generated with [readme-scribe](https://github.com/muesli/readme-scribe).
