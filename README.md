@@ -2,18 +2,20 @@ Hey 👋 I'm Justin. I lead engineering at [runkora](https://runkora.io), where 
 
 #### What I'm working on
 
-- [runkora/kora](https://github.com/runkora/kora) - Run a software factory on your own Kubernetes cluster. The open source control plane for agent factories. (2 days ago)
+- [runkora/kora](https://github.com/runkora/kora) - Run a software factory on your own Kubernetes cluster. The open source control plane for agent factories. (1 day ago)
 - [runkora/examples](https://github.com/runkora/examples) - Examples and agent factories to run on kora (1 month ago)
 
 #### Latest releases I've contributed to
 
+- [runkora/kora](https://github.com/runkora/kora) ([v0.13.0](https://github.com/runkora/kora/releases/tag/v0.13.0), 1 day ago) - Run a software factory on your own Kubernetes cluster. The open source control plane for agent factories.
 - [entrhq/stitch](https://github.com/entrhq/stitch) ([v2.0.2](https://github.com/entrhq/stitch/releases/tag/v2.0.2), 11 months ago) - A lightweight, SwiftUI inspired dependency injection (DI) library that is compile time safe.
 
 #### Recent pull requests
 
-- [fix(inferencegw): refresh catalog before registering model scopes](https://github.com/runkora/kora/pull/1134) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
-- [fix(build): declare GH_STACK_VERSION in docker-bake.hcl](https://github.com/runkora/kora/pull/1131) on [runkora/kora](https://github.com/runkora/kora) (2 days ago)
-- [feat(sandbox): add the gh stack extension to kora-sandbox-dev](https://github.com/runkora/kora/pull/1128) on [runkora/kora](https://github.com/runkora/kora) (2 days ago)
-- [docs(quickstart): fix stale steps in the skill and note the kubectl context](https://github.com/runkora/examples/pull/8) on [runkora/examples](https://github.com/runkora/examples) (2 days ago)
+- [docs: point the VirtualModel link at the declarative-resources model section](https://github.com/runkora/kora/pull/1161) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
+- [fix(session-manager): record no run error when an interrupt cancels a turn](https://github.com/runkora/kora/pull/1160) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
+- [perf(chart): give the frontend server a larger young generation](https://github.com/runkora/kora/pull/1154) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
+- [perf(console): send the agents list only the fields it draws](https://github.com/runkora/kora/pull/1153) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
+- [fix(operator): pull the sandbox sidecar images in the image warmer](https://github.com/runkora/kora/pull/1152) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
 
 Generated with [readme-scribe](https://github.com/muesli/readme-scribe).
