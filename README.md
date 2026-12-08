@@ -7,15 +7,15 @@ Hey 👋 I'm Justin. I lead engineering at [runkora](https://runkora.io), where 
 
 #### Latest releases I've contributed to
 
-- [runkora/kora](https://github.com/runkora/kora) ([v0.14.0-rc.5](https://github.com/runkora/kora/releases/tag/v0.14.0-rc.5), 3 days ago) - Run a software factory on your own Kubernetes cluster. The open source control plane for agent factories.
+- [runkora/kora](https://github.com/runkora/kora) ([v0.14.0-rc.7](https://github.com/runkora/kora/releases/tag/v0.14.0-rc.7), 1 day ago) - Run a software factory on your own Kubernetes cluster. The open source control plane for agent factories.
 - [entrhq/stitch](https://github.com/entrhq/stitch) ([v2.0.2](https://github.com/entrhq/stitch/releases/tag/v2.0.2), 11 months ago) - A lightweight, SwiftUI inspired dependency injection (DI) library that is compile time safe.
 
 #### Recent pull requests
 
-- [ci: save caches on pushes to main only and prune older main entries](https://github.com/runkora/kora/pull/1243) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
-- [chore(check): make check runs a fast commit tier; CI and make check-all run the full set](https://github.com/runkora/kora/pull/1239) on [runkora/kora](https://github.com/runkora/kora) (2 days ago)
-- [Throwaway: seeded CI check failures (do not merge)](https://github.com/runkora/kora/pull/1237) on [runkora/kora](https://github.com/runkora/kora) (2 days ago)
-- [ci: run the pre-commit-only checks in CI and stop stale caches passing](https://github.com/runkora/kora/pull/1236) on [runkora/kora](https://github.com/runkora/kora) (2 days ago)
-- [fix(security): fail make secrets on a finding, and scan staged changes in the pre-commit hook](https://github.com/runkora/kora/pull/1235) on [runkora/kora](https://github.com/runkora/kora) (2 days ago)
+- [fix(observability): select metric exporters by OTEL_METRICS_EXPORTER and set service.instance.id](https://github.com/runkora/kora/pull/1268) on [runkora/kora](https://github.com/runkora/kora) (today)
+- [feat(dev): a configurable local domain, KORA_LOCAL_DOMAIN](https://github.com/runkora/kora/pull/1267) on [runkora/kora](https://github.com/runkora/kora) (today)
+- [feat(console): show how a run got each source and the run an inherited one came from](https://github.com/runkora/kora/pull/1265) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
+- [feat(egressgw): report the branches and pull requests a run creates](https://github.com/runkora/kora/pull/1264) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
+- [feat(integrations): link runs through Jira and Plane keys in branch names and titles](https://github.com/runkora/kora/pull/1263) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
 
 Generated with [readme-scribe](https://github.com/muesli/readme-scribe).
