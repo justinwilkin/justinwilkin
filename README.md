@@ -2,20 +2,20 @@ Hey 👋 I'm Justin. I lead engineering at [runkora](https://runkora.io), where 
 
 #### What I'm working on
 
-- [runkora/kora](https://github.com/runkora/kora) - Run a software factory on your own Kubernetes cluster. The open source control plane for agent factories. (1 day ago)
+- [runkora/kora](https://github.com/runkora/kora) - Run a software factory on your own Kubernetes cluster. The open source control plane for agent factories. (today)
 - [runkora/examples](https://github.com/runkora/examples) - Examples and agent factories to run on kora (1 week ago)
 
 #### Latest releases I've contributed to
 
-- [runkora/kora](https://github.com/runkora/kora) ([v0.14.0-rc.7](https://github.com/runkora/kora/releases/tag/v0.14.0-rc.7), 1 day ago) - Run a software factory on your own Kubernetes cluster. The open source control plane for agent factories.
+- [runkora/kora](https://github.com/runkora/kora) ([v0.14.0-rc.8](https://github.com/runkora/kora/releases/tag/v0.14.0-rc.8), 1 day ago) - Run a software factory on your own Kubernetes cluster. The open source control plane for agent factories.
 - [entrhq/stitch](https://github.com/entrhq/stitch) ([v2.0.2](https://github.com/entrhq/stitch/releases/tag/v2.0.2), 11 months ago) - A lightweight, SwiftUI inspired dependency injection (DI) library that is compile time safe.
 
 #### Recent pull requests
 
-- [fix(observability): select metric exporters by OTEL_METRICS_EXPORTER and set service.instance.id](https://github.com/runkora/kora/pull/1268) on [runkora/kora](https://github.com/runkora/kora) (today)
-- [feat(dev): a configurable local domain, KORA_LOCAL_DOMAIN](https://github.com/runkora/kora/pull/1267) on [runkora/kora](https://github.com/runkora/kora) (today)
-- [feat(console): show how a run got each source and the run an inherited one came from](https://github.com/runkora/kora/pull/1265) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
-- [feat(egressgw): report the branches and pull requests a run creates](https://github.com/runkora/kora/pull/1264) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
-- [feat(integrations): link runs through Jira and Plane keys in branch names and titles](https://github.com/runkora/kora/pull/1263) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
+- [fix(agents): wait for the workload cache&#39;s watches before a test writes](https://github.com/runkora/kora/pull/1279) on [runkora/kora](https://github.com/runkora/kora) (today)
+- [perf(local): one-node cluster, Compose registry and pull-through caches](https://github.com/runkora/kora/pull/1276) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
+- [perf(local): faster make reset on the current topology](https://github.com/runkora/kora/pull/1275) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
+- [fix(policy): poll the gateway bundle sooner, and answer 304 for an unchanged one](https://github.com/runkora/kora/pull/1274) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
+- [fix(observability): follow the OpenTelemetry SDK environment specification for metrics, OTLP and resource identity](https://github.com/runkora/kora/pull/1268) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
 
 Generated with [readme-scribe](https://github.com/muesli/readme-scribe).
