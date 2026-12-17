@@ -2,7 +2,7 @@ Hey 👋 I'm Justin. I lead engineering at [runkora](https://runkora.io), where 
 
 #### What I'm working on
 
-- [runkora/kora](https://github.com/runkora/kora) - Run a software factory on your own Kubernetes cluster. The open source control plane for agent factories. (1 day ago)
+- [runkora/kora](https://github.com/runkora/kora) - Run a software factory on your own Kubernetes cluster. The open source control plane for agent factories. (2 days ago)
 - [runkora/examples](https://github.com/runkora/examples) - Examples and agent factories to run on kora (2 weeks ago)
 
 #### Latest releases I've contributed to
@@ -11,10 +11,10 @@ Hey 👋 I'm Justin. I lead engineering at [runkora](https://runkora.io), where 
 
 #### Recent pull requests
 
-- [fix(session-manager): export Claude Code metrics with cumulative temporality](https://github.com/runkora/kora/pull/1330) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
-- [Set GOMEMLIMIT to 90% of each Go container&#39;s memory limit](https://github.com/runkora/kora/pull/1329) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
-- [Send the loaded bundle&#39;s ETag when the evaluator polls](https://github.com/runkora/kora/pull/1328) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
-- [Activate each tenant bundle once in the policy evaluator](https://github.com/runkora/kora/pull/1326) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
-- [Build the requires covering index once per bundle compile](https://github.com/runkora/kora/pull/1325) on [runkora/kora](https://github.com/runkora/kora) (2 days ago)
+- [Reject unrepresentable history and audit the full inference stack](https://github.com/runkora/kora/pull/1352) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
+- [Exercise deployed agent sessions and publish operational checks](https://github.com/runkora/kora/pull/1351) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
+- [Reserve per-attempt tenant commitments before inference](https://github.com/runkora/kora/pull/1350) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
+- [Reduce bridge allocations and instrument stream latency](https://github.com/runkora/kora/pull/1349) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
+- [Add repeatable synthetic gateway and CLI conformance checks](https://github.com/runkora/kora/pull/1348) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
 
 Generated with [readme-scribe](https://github.com/muesli/readme-scribe).
