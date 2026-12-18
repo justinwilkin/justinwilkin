@@ -2,7 +2,7 @@ Hey 👋 I'm Justin. I lead engineering at [runkora](https://runkora.io), where 
 
 #### What I'm working on
 
-- [runkora/kora](https://github.com/runkora/kora) - Run a software factory on your own Kubernetes cluster. The open source control plane for agent factories. (today)
+- [runkora/kora](https://github.com/runkora/kora) - Run a software factory on your own Kubernetes cluster. The open source control plane for agent factories. (1 day ago)
 - [runkora/examples](https://github.com/runkora/examples) - Examples and agent factories to run on kora (2 weeks ago)
 
 #### Latest releases I've contributed to
@@ -11,10 +11,10 @@ Hey 👋 I'm Justin. I lead engineering at [runkora](https://runkora.io), where 
 
 #### Recent pull requests
 
-- [Bound buffered upstream inference calls](https://github.com/runkora/kora/pull/1358) on [runkora/kora](https://github.com/runkora/kora) (today)
-- [fix(inference): keep Chat target reasoning on translated routes](https://github.com/runkora/kora/pull/1357) on [runkora/kora](https://github.com/runkora/kora) (today)
-- [fix(inference): check budgets on recorded spend without reservations](https://github.com/runkora/kora/pull/1356) on [runkora/kora](https://github.com/runkora/kora) (today)
-- [Drop reasoning effort on the Messages bridge and fix verification findings](https://github.com/runkora/kora/pull/1355) on [runkora/kora](https://github.com/runkora/kora) (today)
-- [Reject unrepresentable history and audit the full inference stack](https://github.com/runkora/kora/pull/1352) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
+- [Count complete skill reads across Claude Code, Codex and OpenCode](https://github.com/runkora/kora/pull/1361) on [runkora/kora](https://github.com/runkora/kora) (today)
+- [Bound buffered upstream inference calls](https://github.com/runkora/kora/pull/1358) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
+- [fix(inference): keep Chat target reasoning on translated routes](https://github.com/runkora/kora/pull/1357) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
+- [fix(inference): check budgets on recorded spend without reservations](https://github.com/runkora/kora/pull/1356) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
+- [Drop reasoning effort on the Messages bridge and fix verification findings](https://github.com/runkora/kora/pull/1355) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
 
 Generated with [readme-scribe](https://github.com/muesli/readme-scribe).
