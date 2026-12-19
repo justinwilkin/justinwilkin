@@ -2,7 +2,7 @@ Hey 👋 I'm Justin. I lead engineering at [runkora](https://runkora.io), where 
 
 #### What I'm working on
 
-- [runkora/kora](https://github.com/runkora/kora) - Run a software factory on your own Kubernetes cluster. The open source control plane for agent factories. (1 day ago)
+- [runkora/kora](https://github.com/runkora/kora) - Run a software factory on your own Kubernetes cluster. The open source control plane for agent factories. (2 days ago)
 - [runkora/examples](https://github.com/runkora/examples) - Examples and agent factories to run on kora (2 weeks ago)
 
 #### Latest releases I've contributed to
@@ -11,10 +11,10 @@ Hey 👋 I'm Justin. I lead engineering at [runkora](https://runkora.io), where 
 
 #### Recent pull requests
 
-- [Count complete skill reads across Claude Code, Codex and OpenCode](https://github.com/runkora/kora/pull/1361) on [runkora/kora](https://github.com/runkora/kora) (today)
-- [Bound buffered upstream inference calls](https://github.com/runkora/kora/pull/1358) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
-- [fix(inference): keep Chat target reasoning on translated routes](https://github.com/runkora/kora/pull/1357) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
-- [fix(inference): check budgets on recorded spend without reservations](https://github.com/runkora/kora/pull/1356) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
-- [Drop reasoning effort on the Messages bridge and fix verification findings](https://github.com/runkora/kora/pull/1355) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
+- [feat(settings): compose personal API key permissions beyond 100 scopes](https://github.com/runkora/kora/pull/1368) on [runkora/kora](https://github.com/runkora/kora) (today)
+- [feat(hades): use a shared single-choice dropdown across the console](https://github.com/runkora/kora/pull/1366) on [runkora/kora](https://github.com/runkora/kora) (today)
+- [feat(console): separate preferences, connected accounts and personal access](https://github.com/runkora/kora/pull/1365) on [runkora/kora](https://github.com/runkora/kora) (today)
+- [feat(console): manage personal API keys in Settings](https://github.com/runkora/kora/pull/1364) on [runkora/kora](https://github.com/runkora/kora) (today)
+- [feat(policy): edit direct grants and roles in the access wizard](https://github.com/runkora/kora/pull/1363) on [runkora/kora](https://github.com/runkora/kora) (today)
 
 Generated with [readme-scribe](https://github.com/muesli/readme-scribe).
