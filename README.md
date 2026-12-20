@@ -2,7 +2,7 @@ Hey 👋 I'm Justin. I lead engineering at [runkora](https://runkora.io), where 
 
 #### What I'm working on
 
-- [runkora/kora](https://github.com/runkora/kora) - Run a software factory on your own Kubernetes cluster. The open source control plane for agent factories. (2 days ago)
+- [runkora/kora](https://github.com/runkora/kora) - Run a software factory on your own Kubernetes cluster. The open source control plane for agent factories. (today)
 - [runkora/examples](https://github.com/runkora/examples) - Examples and agent factories to run on kora (2 weeks ago)
 
 #### Latest releases I've contributed to
@@ -11,10 +11,10 @@ Hey 👋 I'm Justin. I lead engineering at [runkora](https://runkora.io), where 
 
 #### Recent pull requests
 
-- [feat(settings): compose personal API key permissions beyond 100 scopes](https://github.com/runkora/kora/pull/1368) on [runkora/kora](https://github.com/runkora/kora) (today)
-- [feat(hades): use a shared single-choice dropdown across the console](https://github.com/runkora/kora/pull/1366) on [runkora/kora](https://github.com/runkora/kora) (today)
-- [feat(console): separate preferences, connected accounts and personal access](https://github.com/runkora/kora/pull/1365) on [runkora/kora](https://github.com/runkora/kora) (today)
-- [feat(console): manage personal API keys in Settings](https://github.com/runkora/kora/pull/1364) on [runkora/kora](https://github.com/runkora/kora) (today)
-- [feat(policy): edit direct grants and roles in the access wizard](https://github.com/runkora/kora/pull/1363) on [runkora/kora](https://github.com/runkora/kora) (today)
+- [Group related permissions and include MCP gateway access with tool grants](https://github.com/runkora/kora/pull/1378) on [runkora/kora](https://github.com/runkora/kora) (today)
+- [Show the current time in the selected time zone in Clock preferences](https://github.com/runkora/kora/pull/1377) on [runkora/kora](https://github.com/runkora/kora) (today)
+- [Make agent run management include run and agent reads](https://github.com/runkora/kora/pull/1376) on [runkora/kora](https://github.com/runkora/kora) (today)
+- [Fix grant and role review across Settings and Model Gateway](https://github.com/runkora/kora/pull/1375) on [runkora/kora](https://github.com/runkora/kora) (today)
+- [feat(settings): group role and grant permissions and add role descriptions](https://github.com/runkora/kora/pull/1374) on [runkora/kora](https://github.com/runkora/kora) (today)
 
 Generated with [readme-scribe](https://github.com/muesli/readme-scribe).
