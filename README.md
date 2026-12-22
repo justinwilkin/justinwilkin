@@ -2,8 +2,8 @@ Hey 👋 I'm Justin. I lead engineering at [runkora](https://runkora.io), where 
 
 #### What I'm working on
 
-- [runkora/kora](https://github.com/runkora/kora) - Run a software factory on your own Kubernetes cluster. The open source control plane for agent factories. (today)
-- [runkora/examples](https://github.com/runkora/examples) - Examples and agent factories to run on kora (2 weeks ago)
+- [runkora/kora](https://github.com/runkora/kora) - Run a software factory on your own Kubernetes cluster. The open source control plane for agent factories. (1 day ago)
+- [runkora/examples](https://github.com/runkora/examples) - Examples and agent factories to run on kora (3 weeks ago)
 
 #### Latest releases I've contributed to
 
@@ -11,10 +11,10 @@ Hey 👋 I'm Justin. I lead engineering at [runkora](https://runkora.io), where 
 
 #### Recent pull requests
 
-- [Group related permissions and include MCP gateway access with tool grants](https://github.com/runkora/kora/pull/1378) on [runkora/kora](https://github.com/runkora/kora) (today)
-- [Show the current time in the selected time zone in Clock preferences](https://github.com/runkora/kora/pull/1377) on [runkora/kora](https://github.com/runkora/kora) (today)
-- [Make agent run management include run and agent reads](https://github.com/runkora/kora/pull/1376) on [runkora/kora](https://github.com/runkora/kora) (today)
-- [Fix grant and role review across Settings and Model Gateway](https://github.com/runkora/kora/pull/1375) on [runkora/kora](https://github.com/runkora/kora) (today)
-- [feat(settings): group role and grant permissions and add role descriptions](https://github.com/runkora/kora/pull/1374) on [runkora/kora](https://github.com/runkora/kora) (today)
+- [feat: support SPIRE as a workload identity provider](https://github.com/runkora/kora/pull/1393) on [runkora/kora](https://github.com/runkora/kora) (today)
+- [feat: remove Istio and enforce workload traffic through kora](https://github.com/runkora/kora/pull/1392) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
+- [ci: verify tenant peer identity with the chart-pinned Envoy binary](https://github.com/runkora/kora/pull/1389) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
+- [feat(chart): deploy the standalone issuer, capture installer and Envoy gateway](https://github.com/runkora/kora/pull/1387) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
+- [feat: issue SPIFFE credentials and enforce traffic with chained capture and Envoy](https://github.com/runkora/kora/pull/1386) on [runkora/kora](https://github.com/runkora/kora) (1 day ago)
 
 Generated with [readme-scribe](https://github.com/muesli/readme-scribe).
