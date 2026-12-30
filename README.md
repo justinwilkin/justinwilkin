@@ -3,7 +3,7 @@ Hey 👋 I'm Justin. I lead engineering at [runkora](https://runkora.io), where 
 #### What I'm working on
 
 - [runkora/kora](https://github.com/runkora/kora) - Run a software factory on your own Kubernetes cluster. The open source control plane for agent factories. (1 week ago)
-- [runkora/examples](https://github.com/runkora/examples) - Examples and agent factories to run on kora (4 weeks ago)
+- [runkora/examples](https://github.com/runkora/examples) - Examples and agent factories to run on kora (1 month ago)
 
 #### Latest releases I've contributed to
 
